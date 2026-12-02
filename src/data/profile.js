@@ -80,8 +80,9 @@ export const profile = {
       period: "May 2026 — Sep 2026",
       location: "New York, NY",
       bullets: [
-        "Trained a two-tower bidirectional Mamba SSM from scratch for long-sequence conditional modeling at 50K token context across 5.5M training examples and 35 conditioning classes, achieving 53x F1 improvement over a prior SSM baseline on 157K held-out examples.",
-        "Designed a softmax ranking architecture with ListNet loss, gradient checkpointing, and gene-specific embeddings to predict conditional output distributions from raw sequence input, lifting held-out ranking Pearson from 0.000 to 0.192 across 20K classes.",
+        "Trained a bidirectional-encoder, causal-decoder Mamba SSM (State Space Model) from scratch in PyTorch for 50K-token long-context sequence labeling, with learned embeddings and MLP heads, raising boundary-detection F1 from 0.015 (baseline) to 0.791.",
+        "Benchmarked Mamba against FlashAttention and standard Transformer attention from 2K to 50K tokens on an NVIDIA L40S GPU; Mamba ran 2.2x faster at 50K tokens (single layer), with a speed crossover near 16K tokens.",
+        "Replaced 130GB of JSON with a 7.17GB indexed SQLite store (5.5M rows, 18x smaller) and node-local caching for GPU training jobs on an HPC cluster.",
       ],
     },
     {
@@ -91,8 +92,8 @@ export const profile = {
       period: "Jun 2026 — Aug 2026",
       location: "New York, NY",
       bullets: [
-        "Built unsupervised misinformation pipeline on 553 Bluesky posts and 1,770 quotes via AT Protocol, sentence-transformers, and Llama 3, finding 84% of detected mutation occurs at the first propagation hop, confirmed via a 3.5x scale-up.",
-        "Engineered dual-signal mutation detector combining semantic drift scoring with rule-based NLP, showing embeddings alone miss real distortions and source removal dominates across 40% of cases, deployed via FastAPI and Streamlit.",
+        "Built a hybrid BM25 + MiniLM retrieval system over 1M+ Bluesky posts via AT Protocol and RRF, reaching recall@10 of 0.886 on direct queries and 0.745 on paraphrased queries.",
+        "Engineered a 3-vote Llama 3 citation judge with one-retry loop, achieving 97.3% acceptance on correct citations and 0.7% false-acceptance on random wrong posts across 600 test cases.",
       ],
     },
     {

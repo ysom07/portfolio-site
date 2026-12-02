@@ -77,12 +77,12 @@ export const profile = {
       role: "AI/ML Research Intern",
       org: "New York Genome Center",
       logo: "/logos/nygc.png",
-      period: "May 2026 — Sep 2026",
+      period: "May 2026 — Aug 2026",
       location: "New York, NY",
       bullets: [
-        "Trained a bidirectional-encoder, causal-decoder Mamba SSM (State Space Model) from scratch in PyTorch for 50K-token long-context sequence labeling, with learned embeddings and MLP heads, raising boundary-detection F1 from 0.015 (baseline) to 0.791.",
-        "Benchmarked Mamba against FlashAttention and standard Transformer attention from 2K to 50K tokens on an NVIDIA L40S GPU; Mamba ran 2.2x faster at 50K tokens (single layer), with a speed crossover near 16K tokens.",
-        "Replaced 130GB of JSON with a 7.17GB indexed SQLite store (5.5M rows, 18x smaller) and node-local caching for GPU training jobs on an HPC cluster.",
+        "Trained a bidirectional-encoder, causal-decoder Mamba SSM (State Space Model) from scratch in PyTorch for 50K-token long-context sequence labeling, with learned embeddings and MLP heads, raising boundary-detection F1 from 0.015 (Hyena baseline) to 0.791.",
+        "Benchmarked Mamba against FlashAttention and standard Transformer attention from 2K–50K tokens on an NVIDIA L40S GPU; Mamba ran 2.2x faster per layer at 50K tokens, with a speed crossover between 8K and 16K tokens.",
+        "Designed a learning-to-rank pipeline with ListNet loss, softmax candidate scoring, and gradient checkpointing on 5.5M training examples, lifting held-out ranking Pearson from 0.000 to 0.1975 across 20K output classes.",
       ],
     },
     {

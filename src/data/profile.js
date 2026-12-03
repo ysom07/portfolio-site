@@ -178,6 +178,15 @@ export const profile = {
       links: { github: "https://github.com/ysom07/citibike-demand-forecasting" },
     },
     {
+      title: "Creator Lifecycle Intelligence Platform",
+      category: "Causal Inference",
+      year: "2026",
+      image: "/projects/creator-lifecycle-platform.svg",
+      description: "A three-module survival analysis on 168K+ podcast creators, separating true churn from creators who go quiet and later return, and testing whether monetization causally drives retention.",
+      tags: ["Python", "XGBoost", "Causal Inference", "Survival Analysis"],
+      links: { github: "https://github.com/ysom07/creator-lifecycle-platform" },
+    },
+    {
       title: "TrueSignal",
       category: "Multimodal AI",
       year: "2026",
